@@ -1,0 +1,26 @@
+{
+  "name": "aoc2025",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/drzamich/advent-of-code-2025#readme",
+  "bugs": {
+    "url": "https://github.com/drzamich/advent-of-code-2025/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drzamich/advent-of-code-2025.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "day2_1.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "solve": "tsx day11_2.ts"
+  },
+  "dependencies": {
+    "mathjs": "^15.1.0",
+    "tsx": "^4.21.0",
+    "z3-solver": "^4.15.4"
+  }
+}
